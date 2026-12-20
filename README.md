@@ -6,7 +6,8 @@ measured on real traffic rather than on the feature vector, and does a quantum-c
 (PennyLane VQC) hold up any better than a classical one (NumPy MLP)?
 
 > **Status:** experiments complete for two attack families (C2 beaconing and data exfiltration).
-> The paper is being prepared for *Computers & Security* in [`paper/tex/`](paper/tex/).
+> The paper is out as a preprint on Zenodo, [10.5281/zenodo.25441447](https://doi.org/10.5281/zenodo.25441447);
+> its LaTeX source is in [`paper/tex/`](paper/tex/).
 
 ## Key findings
 
@@ -243,6 +244,21 @@ data split fixed and varies only the model seed; seed 0 reproduces the paper's d
   detectable signature *is* their function.
 
 ## Citation
+
+The paper is a preprint on Zenodo: [10.5281/zenodo.25441447](https://doi.org/10.5281/zenodo.25441447)
+(resolves to the latest version; v1 is [10.5281/zenodo.25441448](https://doi.org/10.5281/zenodo.25441448)).
+
+```bibtex
+@misc{ravicharan2026problemspace,
+  author    = {Ravicharan, Abhishek},
+  title     = {Problem-Space Evasion of Classical and Quantum Flow-Level Intrusion Detectors:
+               Command-and-Control Beaconing and Data Exfiltration},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25441447}
+}
+```
 
 Code and data are archived on Zenodo: [10.5281/zenodo.23180177](https://doi.org/10.5281/zenodo.23180177) (resolves to the latest version).
 
